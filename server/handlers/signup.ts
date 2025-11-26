@@ -72,6 +72,7 @@ export default async function handleSignup(state: ConnectionState, data: SignupM
       }
     };
   } catch (error: any) {
+    //console.error('Config:', COGNITO_CONFIG);
     return {
       type: "signup_failure",
       body: error.message

@@ -65,6 +65,7 @@ export default async function handleSignin(state: ConnectionState, data: SigninM
       }
     };
   } catch (error: any) {
+    console.error('Config:', COGNITO_CONFIG);
     console.error('Signin error:', error);
     return {
       type: "signin_failure",

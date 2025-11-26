@@ -63,5 +63,7 @@ export const ITEM_IMAGES_SERVICE_CONFIG = {
 export const COGNITO_CONFIG = {
   userPoolId: getEnv('COGNITO_USER_POOL_ID') || '',
   clientId: getEnv('COGNITO_CLIENT_ID') || '',
-  region: getEnv('AWS_REGION') || 'us-west-2'
+  region: 'eu-west-1'
 };
+
+console.error('Config setup:', COGNITO_CONFIG);
